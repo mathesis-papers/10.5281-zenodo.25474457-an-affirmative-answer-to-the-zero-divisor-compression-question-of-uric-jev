@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 69636,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "127d3d70a96ec535e7ebf77beaf45a4e6d842c01d7db0f8ff20da01f35e93e57",
+      "sha256": "127d3d70a96ec535e7ebf77beaf45a4e6d842c01d7db0f8ff20da01f35e93e57"
+    },
+    "source": {
+      "bytes": 6093,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "04bf1f9f30c74c4cd653b06f5c0884df68006697ea85c2965f901225a787ba1d",
+      "sha256": "04bf1f9f30c74c4cd653b06f5c0884df68006697ea85c2965f901225a787ba1d"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We answer open Question 2.4 of Đurić, Jevđenić and Stopar (arXiv:1810.02776v1, p. 5) affirmatively by testing zero products against additive characters in a finite ring extension. For every functorial compression in the question, equivalent elements a,b of a finite unital ring satisfy a=bu=vb for units u,v. Even for split embeddings alone, the coarsest compression on all unital rings identifies exactly the pairs with aA=bA and Aa=Ab. For finite A the extension has size |A|², optimal in general for recovering all one-sided ideals by annihilators.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "a23bdffd22e6331a08bdfdf51bed90fb0f2ca8d1",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/a23bdffd22e6331a08bdfdf51bed90fb0f2ca8d1/D5/S3/Combinatorics/Graph/ZeroDivisor/DJSNaturalCompression.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 69636,
+      "sha256": "127d3d70a96ec535e7ebf77beaf45a4e6d842c01d7db0f8ff20da01f35e93e57",
+      "url": "/api/v1/collected-papers/duric-jevdenic-stopar-question-24/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-21T07:11:29.268043970Z",
+    "record": "duric-jevdenic-stopar-question-24",
+    "repository_name": "10.5281-zenodo.25474457-an-affirmative-answer-to-the-zero-divisor-compression-question-of-uric-jev",
+    "source": {
+      "bytes": 6093,
+      "sha256": "04bf1f9f30c74c4cd653b06f5c0884df68006697ea85c2965f901225a787ba1d",
+      "url": "/api/v1/collected-papers/duric-jevdenic-stopar-question-24/files/source?version=1"
+    },
+    "title": "An affirmative answer to the zero-divisor compression question of Đurić, Jevđenić and Stopar",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-21T07:11:29.268043970Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "duric-jevdenic-stopar-question-24"
+  }
+}

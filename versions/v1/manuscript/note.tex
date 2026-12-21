@@ -1,0 +1,292 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={An affirmative answer to the zero-divisor compression question of \DJ uri\'c, Jev\dj eni\'c and Stopar},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Natural equivalences on unital rings; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{An affirmative answer to the zero-divisor\\compression question of
+\DJ uri\'c, Jev\dj eni\'c and Stopar}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{20 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We answer open Question~2.4 of \DJ uri\'c, Jev\dj eni\'c and Stopar
+(arXiv:1810.02776v1, p.~5) affirmatively by testing zero products
+against additive characters in a finite ring extension.
+For every functorial compression in the question, equivalent elements
+$a,b$ of a finite unital ring satisfy $a=bu=vb$ for units $u,v$.
+Even for split embeddings alone, the coarsest compression on all unital rings
+identifies exactly the pairs with $aA=bA$ and $Aa=Ab$.
+For finite $A$ the extension has size $|A|^2$, optimal in general
+for recovering all one-sided ideals by annihilators.
+\end{abstract}
+
+\section{What the edges determine}
+
+\DJ uri\'c, Jev\dj eni\'c and Stopar pose the following open question
+\cite[Question~2.4, p.~5]{djs}.
+\begin{quote}
+\textquotedblleft Does the conclusion of Proposition 2.3 hold for any finite unital ring $A$?''
+\end{quote}
+Yes. The key is to enlarge $A$ so that incoming and outgoing edges
+determine the two principal ideals of each element.
+\DJ uri\'c, Jev\dj eni\'c and Stopar proved the necessary implication
+for products of finite unital algebras over fields by using regular
+representations into matrix algebras \cite[Proposition~2.3, pp.~4--5]{djs}.
+They suggested studying endomorphisms of finite abelian $p$-groups
+to treat the remaining rings. For commutative rings one can use the quotient
+$A/aA$ to detect membership in $aA$, as in \cite[Proposition~3.1,
+p.~4]{comm} for finite rings and Sbarra and Zanardo
+\cite[Proposition~3.6 and Remark~3.9, pp.~8--9]{sz} in general.
+In a noncommutative ring $aA$ need not be two-sided.
+
+Work either with all finite unital rings or with all unital rings.
+Multiplication is associative and may be noncommutative. For each ring
+$A$ let $\approx_A$ be an equivalence relation on all its elements.
+Write $[a]$ for the class of $a$. We require that the rules
+\[
+   [a]\longrightarrow[b]\ \Longleftrightarrow\ ab=0,
+   \qquad [a]\longmapsto[f(a)]\quad(f\colon A\to B\text{ unital})
+\]
+define a functor to directed graphs. Thus the edge rule holds for
+every choice of representatives, including when the classes coincide,
+and $a\approx_A b$ implies $f(a)\approx_B f(b)$.
+Conversely, these two requirements suffice, since homomorphisms preserve
+zero products and the class maps respect identities and composition.
+
+We will need compatibility only with split embeddings, homomorphisms
+with a left inverse that is itself a unital ring homomorphism.
+
+\section{Detecting ideals by characters}
+
+\begin{theorem}\label{test}
+Every unital ring $A$ admits a split unital extension $S$ such that
+for all $X\subseteq A$ and $b\in A$,
+\[
+ b\in XA\iff \ell_S(X)b=0,\qquad b\in AX\iff b\,r_S(X)=0.
+\]
+Here $XA,AX$ denote the generated right and left ideals (allowing
+finite sums), $\ell_S(X)=\{z\in S:zX=0\}$ and
+$r_S(X)=\{z\in S:Xz=0\}$. Vanishing means vanishing on every member.
+One can take $S$ commutative if $A$ is commutative and of size
+$|A|^2$ if $A$ is finite.
+\end{theorem}
+
+\begin{proof}
+Use the character trivial extension as in Hou and Nechaev \cite{hn}.
+For finite rings the corresponding annihilator identities appear in
+\cite[Proposition~2.10, p.~7]{gp}. We give the argument for all rings.
+
+For an abelian group $G$ put $G^*=\operatorname{Hom}_{\mathbb Z}
+(G,\mathbb Q/\mathbb Z)$. If $H\le G$ and $x\notin H$, some
+$\chi\in G^*$ vanishes on $H$ and satisfies $\chi(x)\ne0$.
+Indeed, send $x+H$ in its cyclic subgroup of $G/H$ to $1/n$ modulo
+$\mathbb Z$ if it has finite order $n>1$, and to $1/2$ modulo
+$\mathbb Z$ if it has infinite order. Since $\mathbb Q/\mathbb Z$ is
+divisible, this character extends to $G/H$ \cite[Tag 01D7]{stacks}.
+Compose with the quotient map. In particular a subgroup is determined
+by the characters vanishing on it.
+
+
+Let $A^*$ denote the character group of the additive group of $A$.
+Give it the two actions
+\[
+   (a\chi)(x)=\chi(xa),\qquad (\chi b)(x)=\chi(bx).
+\]
+Associativity in $A$ gives the left and right module laws, and both
+$((a\chi)b)(x)$ and $(a(\chi b))(x)$ equal $\chi(bxa)$.
+Form the trivial extension $S=A\oplus A^*$ with componentwise addition and
+\[
+     (a,\chi)(b,\psi)=(ab,a\psi+\chi b).
+\]
+The commuting actions give associativity. Indeed, the second component of
+either triple product with third factor $(c,\rho)$ is
+$(ab)\rho+(a\psi)c+\chi(bc)$. The unit is $(1,0)$.
+Projection onto $A$
+retracts the inclusion $i(a)=(a,0)$. For commutative $A$ the two
+actions coincide. For finite $A$ each cyclic summand of order $m$
+of its additive group has exactly $m$ characters, giving $|A^*|=|A|$.
+
+Any $z$ killing $X$ on the left kills $XA$ on the left. Conversely,
+if $b\notin XA$, choose $\chi$ vanishing on $XA$ with $\chi(b)\ne0$.
+Then $(0,\chi)i(a)=(0,\chi a)$ vanishes for each $a\in X$, since
+$(\chi a)(x)=\chi(ax)$. It does not vanish for $a=b$ (take $x=1$).
+Using $(a\chi)(x)=\chi(xa)$ in the reverse product proves the other test.
+\end{proof}
+
+\begin{corollary}\label{coarse}
+On all unital rings, or on all finite unital rings, the coarsest
+family of equivalences preserved by split unital embeddings and making
+the edges $[a]\to[b]\iff ab=0$ well defined is
+\[
+ a\sim_A b\quad\Longleftrightarrow\quad aA=bA\text{ and }Aa=Ab.
+\]
+The conclusion holds also with all unital homomorphisms, and in
+each case one may restrict the rings to commutative rings.
+\end{corollary}
+\begin{proof}
+If $a\approx_A b$, their images in the extension of Theorem~\ref{test}
+are equivalent, hence have identical left and right annihilators there.
+Applying the tests to singletons gives both ideal equalities.
+
+Conversely, equality of principal right ideals amounts to two
+factorizations $a=bs$ and $b=at$, which persist under every
+homomorphism. The same holds on the left. Thus $\sim_A$ is an
+equivalence respected by all the maps. If $a\sim_A a'$ and
+$b\sim_A b'$, write $a'=ra$ and $b'=bs$. Then $ab=0$ implies
+$a'b'=r(ab)s=0$, and symmetry gives the converse. This proves
+maximality for the relation of \cite[Definition~6.1, p.~28]{djs}.
+
+In the commutative case we recover the principal ideals of
+\cite[Definition~6.1, p.~13]{comm}, since the extension stays commutative.
+\end{proof}
+
+\begin{corollary}
+Let each finite unital ring $A$ carry an equivalence $\approx_A$ preserved
+by split unital embeddings between finite rings. If $xy=0$ depends
+only on the ordered pair of classes of $x,y$ in each ring, then
+$a\approx_A b$ implies $a=bu=vb$ for some units $u,v$ of $A$.
+\end{corollary}
+\begin{proof}
+Corollary~\ref{coarse} gives both ideal equalities.
+The unit conclusion also follows from the stronger one-sided criterion
+of \cite[Proposition~2.2, p.~4]{djs} applied on each side
+(see Wood \cite{wood} and \cite[Theorem~2.6, p.~4]{gp}).
+Here is a direct construction using both equalities. Choose $s,t\in A$ with $a=bs$ and $b=ta$.
+Then $b=tbs$, hence $b=t^kbs^k$ for every positive integer $k$.
+Choose $n>0$ such that $e=s^n$ is idempotent. Indeed, finiteness
+gives $s^i=s^{i+d}$ for some $i,d>0$, so any multiple $n$ of $d$
+with $n\ge i$ satisfies $s^{2n}=s^n$. We have
+\[
+          be=(t^nbe)e=t^nbe=b .
+\]
+As $e$ commutes with $s$ and $e(1-e)=(1-e)e=0$, the elements
+\[
+       u=se+1-e,\qquad w=s^{n-1}e+1-e
+\]
+satisfy $uw=wu=s^ne^2+1-e=1$. Hence $bu=bes+b(1-e)=bs=a$.
+Applying the same construction to the opposite ring interchanges
+the two ideal equalities and gives $a=vb$ in $A$ for a unit $v$.
+Conversely, $a=bu$ gives $aA=bA$ and $a=vb$ gives $Aa=Ab$.
+The argument also covers the zero ring, where $1=0$.
+\end{proof}
+
+In particular this covers the endomorphism rings suggested in
+\cite[p.~5]{djs}, since the endomorphisms of a finite abelian $p$-group
+form a finite unital ring. Together with the converse this gives
+precisely the compression of \cite[Definition~2.5, p.~6]{djs}.
+
+\begin{example}[An infinite ring]
+In $A=\mathbb Z[t]/(5t,t^2)$ the elements $t$ and $2t$ generate
+the same ideal since $3(2t)=t$. Every element has a unique form
+$m+ct$ with $m\in\mathbb Z$ and $c\in\mathbb Z/5\mathbb Z$,
+by the defining relations. A unit maps to $\pm1$ modulo $(t)$,
+so it sends $t$ to $\pm t$ by multiplication. Neither value is $2t$.
+\end{example}
+
+\section{How small can the extension be?}
+
+The next bound concerns recovery for all subsets, a stronger
+requirement than distinguishing principal ideals.
+
+\begin{theorem}
+Let $V$ be a vector space of finite dimension $d\ge2$ over $\mathbb F_2$.
+Give $A=\mathbb F_2\oplus V$ componentwise addition and multiplication
+$(a,v)(b,w)=(ab,aw+bv)$. Suppose $S$ is a finite ring containing $A$
+with the same identity. Identify $V$ with $0\oplus V$.
+If for every subspace $H\le V$ and $v\in V\setminus H$
+there exist $z,w\in S$ with
+\[
+ zH=Hw=0,\qquad zv\ne0,\qquad vw\ne0,
+\]
+then $|S|\ge |A|^2$. Equality is attainable.
+\end{theorem}
+\begin{proof}
+Because $V^2=0$, each subspace is an ideal of $A$. Theorem~\ref{test}
+therefore supplies such an extension of order $|A|^2$.
+
+Since $S$ has characteristic two, the map
+$S\to\operatorname{Hom}_{\mathbb F_2}(V,S)$ sending $z$ to
+$T_z\colon v\mapsto zv$ is linear. Write $L$ for its kernel.
+For each hyperplane $H$ some $T_z$ has kernel exactly $H$, by the
+hypothesis applied to any $v$ outside $H$. There are $2^d-1$
+hyperplanes, one per nonzero functional. The image also contains
+the zero map and the inclusion $T_1$, whose kernels are not hyperplanes.
+Hence $|S/L|\ge 2^d+1$ additively, so $\dim(S/L)\ge d+1$.
+
+We have $V\subseteq L$. If $L=V$, then $zV\subseteq V$ for every $z$
+because $(zV)V=0$. Also $(Vz)V=V(zV)=0$, so $Vz\subseteq V$.
+Right multiplication by any $w$ now preserves every hyperplane
+$H=\ker T_z$, since $z(hw)=(zh)w=0$ for $h\in H$. It preserves
+every line as an intersection of hyperplanes. Such a linear map is
+scalar, as is seen by applying it to basis vectors and their pairwise
+sums. But a scalar cannot kill a nonzero hyperplane and be nonzero
+outside it. This contradicts the hypothesis on $w$.
+Thus $\dim L\ge d+1$, giving $|S|\ge 2^{2d+2}=|A|^2$.
+\end{proof}
+
+\begingroup\raggedright
+\paragraph{Formal scope.}
+In \href{https://github.com/the-omega-institute/trureturing/blob/a23bdffd22e6331a08bdfdf51bed90fb0f2ca8d1/D5/S3/Combinatorics/Graph/ZeroDivisor/DJSNaturalCompression.lean}{\texttt{DJSNaturalCompression.lean}},
+the map \texttt{QuotientDigraphFunctor.\allowbreak toCompression} derives
+the two rules from the quotient functor. The theorem
+\texttt{exists\_units\_of\_equivalent}
+proves both unit equations for finite rings via additive endomorphisms.
+These declarations use all unital homomorphisms.
+The restriction to split embeddings, ideal recovery, maximality,
+the infinite example and the sharp bound have written proofs here.\par
+\endgroup
+
+\begin{thebibliography}{9}
+\bibitem{djs}
+A.~\DJ uri\'c, S.~Jev\dj eni\'c and N.~Stopar,
+\emph{Compressed zero-divisor graphs of noncommutative rings},
+\href{https://arxiv.org/pdf/1810.02776v1}{arXiv:1810.02776v1} (2018).
+Published as \emph{Compressed zero-divisor graphs of matrix rings over
+finite fields}, Linear Multilinear Algebra \textbf{69} (2021), 2012--2039,
+\href{https://doi.org/10.1080/03081087.2019.1655523}{doi:10.1080/03081087.2019.1655523}.
+\bibitem{comm}
+A.~\DJ uri\'c, S.~Jev\dj eni\'c and N.~Stopar,
+\emph{Categorial properties of compressed zero-divisor graphs of finite
+commutative rings}, \href{https://arxiv.org/pdf/1807.11283v1}{arXiv:1807.11283v1} (2018).
+\bibitem{sz}
+E.~Sbarra and M.~Zanardo, \emph{Zero-Divisor Graphs and Zero-Divisor Functors},
+\href{https://arxiv.org/pdf/2203.02952v1}{arXiv:2203.02952v1} (2022).
+\bibitem{hn}
+X.-d.~Hou and A.~A.~Nechaev, \emph{A construction of finite Frobenius
+rings and its application to partial difference sets},
+\href{https://doi.org/10.1016/j.jalgebra.2006.07.034}{J. Algebra \textbf{309} (2007), 1--9}.
+\bibitem{gp}
+H.~Gluesing-Luerssen and T.~Pllaha, \emph{Extension Theorems for Various
+Weight Functions over Frobenius Bimodules},
+\href{https://arxiv.org/pdf/1611.01141v2}{arXiv:1611.01141v2} (2016).
+\bibitem{wood}
+J.~A.~Wood, \emph{Duality for modules over finite rings and applications to coding theory},
+\href{https://doi.org/10.1353/ajm.1999.0024}{Amer. J. Math. \textbf{121} (1999), 555--575}.
+\bibitem{stacks}
+The Stacks Project Authors, \emph{The Stacks Project},
+\href{https://stacks.math.columbia.edu/tag/01D7}{Tag 01D7},
+Injective abelian groups.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}
