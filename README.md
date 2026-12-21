@@ -5,13 +5,15 @@
 We answer open Question 2.4 of Đurić, Jevđenić and Stopar (arXiv:1810.02776v1, p. 5) affirmatively by testing zero products against additive characters in a finite ring extension. For every functorial compression in the question, equivalent elements a,b of a finite unital ring satisfy a=bu=vb for units u,v. Even for split embeddings alone, the coarsest compression on all unital rings identifies exactly the pairs with aA=bA and Aa=Ab. For finite A the extension has size |A|², optimal in general for recovering all one-sided ideals by annihilators.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25474458](https://doi.org/10.5281/zenodo.25474458)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25474457](https://doi.org/10.5281/zenodo.25474457)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [duric-jevdenic-stopar-question-24](https://mathesis-omega-research.apps.chrono-ai.fun/papers/duric-jevdenic-stopar-question-24?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). An affirmative answer to the zero-divisor compression question of Đurić, Jevđenić and Stopar. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/duric-jevdenic-stopar-question-24?version=1
+Haobo Ma, Wenlin Zhang (2026). An affirmative answer to the zero-divisor compression question of Đurić, Jevđenić and Stopar. Mathesis, version 1. https://doi.org/10.5281/zenodo.25474458
 
 ## Statement progress
 
